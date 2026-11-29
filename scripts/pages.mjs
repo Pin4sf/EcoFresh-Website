@@ -86,7 +86,7 @@ const founders = [
         "Founder's Day Honour 2026, IIITDM Jabalpur",
         'Selected for incubation, I-Hub Foundation for Cobotics (IHFC), IIT Delhi (with VION)',
         'Top 14 of 1,300+ teams, LoopX Accelerator Programme, ISB Hyderabad (with EcoFresh)',
-        '16th of 2,500+ participants, Hult Prize Global Entrepreneurship Bootcamp 2025, IIT Bombay (with EcoFresh)',
+        '16th of 1,000+ startup ideas from 2,500+ participants across 8 countries, Hult Prize (in partnership with the United Nations) Global Entrepreneurship Bootcamp 2025, IIT Bombay (with EcoFresh)',
       ],
       knowsAbout: ['Bioplastics', 'PHA', 'Food waste', 'Wearable health technology', 'Biosensors', 'Medical devices', 'Smart manufacturing', 'Product design', 'Fundraising'],
       homeLocation: { '@type': 'Place', name: 'Pune, Maharashtra, India' },
