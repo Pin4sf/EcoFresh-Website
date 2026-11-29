@@ -84,7 +84,6 @@ const founders = [
         'International Second Prize (Second Globally), Together 7.0 Indo-Canada Venture Competition, Schulich School of Business, York University, with TiE and Startup India, 2026 (with EcoFresh)',
         'ISSS National Innovation Award, All India Rank 2, Institute of Smart Structures and Systems, IISc Bengaluru',
         "Founder's Day Honour 2026, IIITDM Jabalpur",
-        'Claude for Startups, Anthropic: selected from 100,000+ startups (with EcoFresh)',
         'Selected for incubation, I-Hub Foundation for Cobotics (IHFC), IIT Delhi (with VION)',
         'Top 14 of 1,300+ teams, LoopX Accelerator Programme, ISB Hyderabad (with EcoFresh)',
         '16th of 2,500+ participants, Hult Prize Global Entrepreneurship Bootcamp 2025, IIT Bombay (with EcoFresh)',
