@@ -46,6 +46,15 @@ const pages = [
     image: 'og-vision.png',
     imageAlt: 'EcoFresh central hub at night (concept render)',
   },
+  {
+    slug: 'privacy',
+    title: 'Privacy Policy | EcoFresh',
+    ogTitle: 'EcoFresh privacy policy',
+    description:
+      'What EcoFresh GreenSync LLP collects when you visit the site or get in touch, why, who else sees it, how long we keep it, and your rights under the DPDP Act.',
+    image: 'og-ecofresh.png',
+    imageAlt: 'EcoFresh logo',
+  },
 ];
 
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
